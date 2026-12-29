@@ -15,7 +15,7 @@ import { getErrorMessage } from '@/shared/lib/api';
 import { useToastStore } from '@/stores/useToastStore';
 import { fmtM } from './angles';
 import { runStakeList, type StakeListIn } from './api';
-import { Findings } from './CalcPage';
+import { Findings } from './CalcPage';
 import { fmtNumber } from '@/shared/lib/formatters';
 
 /** "chainage offset z" per line; offset may be left out (centreline). */

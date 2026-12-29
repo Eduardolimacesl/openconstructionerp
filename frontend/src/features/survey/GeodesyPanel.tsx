@@ -13,7 +13,7 @@ import { useMutation, useQuery, useQueryClient } from '@tanstack/react-query';
 import { Plus, Ruler, Trash2 } from 'lucide-react';
 import { Button, WideModal } from '@/shared/ui';
 import { getErrorMessage } from '@/shared/lib/api';
-import { useToastStore } from '@/stores/useToastStore';
+import { useToastStore } from '@/stores/useToastStore';
 import { fmtNumber } from '@/shared/lib/formatters';
 import {
   getGeodesy,
